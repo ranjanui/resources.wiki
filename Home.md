@@ -16,7 +16,7 @@
   <li><a href="https://medium.com/angularjs-meetup-south-london/angular-new-features-in-angular-1-4-b9b47077a8b2#.j6vymxvxb" target="_blank">Medium.com - New Features in Angular 1.4</a></li>
 </ul>
 
-<h3>Angular 1.5</h3>
+<h4>Angular 1.5</h4>
 <ul>
   <li><a href="https://medium.com/google-developer-experts/angular-new-features-in-angularjs-1-5-24f9b503af15#.ns50gneqs" target="_blank">Medium.com - New Features in Angular 1.5</a></li>
 </ul>
