@@ -8,9 +8,9 @@
 
 
 <br><br>
-<h3>Angular 1.5</h3>
+<h3>Angular 1.4</h3>
 <ul>
-  <li><a href="https://medium.com/angularjs-meetup-south-london/angular-new-features-in-angular-1-4-b9b47077a8b2#.j6vymxvxb" target="_blank">Medium.com - New Features in Angular 1.5</a></li>
+  <li><a href="https://medium.com/angularjs-meetup-south-london/angular-new-features-in-angular-1-4-b9b47077a8b2#.j6vymxvxb" target="_blank">Medium.com - New Features in Angular 1.4</a></li>
   
 </ul>
 
