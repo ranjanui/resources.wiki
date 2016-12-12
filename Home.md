@@ -5,9 +5,27 @@
   <li><a href="http://ccoenraets.github.io/es6-tutorial/" target="_blank">Ecmascript 6 Tutorial</a></li>
 </ul>
 
+
+
+
+<br><br>
+<h3>Angular 1.5</h3>
+<ul>
+  <li><a href="https://medium.com/google-developer-experts/angular-new-features-in-angularjs-1-5-24f9b503af15#.ns50gneqs" target="_blank">Medium.com - New Features in Angular 1.5</a></li>
+  
+</ul>
+
+
 <br><br>
 <h3>Angular 2</h3>
 <ul>
   <li><a href="https://www.sitepoint.com/getting-past-hello-world-angular-2/" target="_blank">Site Point - Part 1</a></li>
   <li><a href="https://www.sitepoint.com/angular-2-components-inputs-outputs/" target="_blank">Site Point - Part2</a></li>
+</ul>
+
+<br><br>
+<h3>Angular 2.1</h3>
+<ul>
+  <li><a href="https://medium.com/google-developer-experts/angular-2-new-features-in-angular-2-1-94132b1888f0#.elu5mxyoc" target="_blank">Medium.com - New Features in Angular 2.1</a></li>
+  
 </ul>
