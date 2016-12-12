@@ -1,10 +1,10 @@
 # My Awesome Resource List
 
-<h3>Angularjs</h3>
-<h4>Ecmascript 2015</h4>
-<ul>
-  <li><a href="http://ccoenraets.github.io/es6-tutorial/" target="_blank">Ecmascript 6 Tutorial</a></li>
-</ul>
+## Angularjs
+### Ecmascript 2015
+
+  * `http://ccoenraets.github.io/es6-tutorial/`
+
 
 <h4>Angular 1.3</h4>
 <ul>
