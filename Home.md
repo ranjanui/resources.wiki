@@ -3,7 +3,7 @@
 ## Angularjs
 ### Ecmascript 2015
 
-  * `http://ccoenraets.github.io/es6-tutorial/`
+  * [Ecmascript2015](http://ccoenraets.github.io/es6-tutorial/)
 
 
 <h4>Angular 1.3</h4>
