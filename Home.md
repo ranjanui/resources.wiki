@@ -1,4 +1,4 @@
-<h2>My Awesome Resource List</h2>
+# My Awesome Resource List
 
 <h3>Angularjs</h3>
 <h4>Ecmascript 2015</h4>
