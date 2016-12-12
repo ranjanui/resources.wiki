@@ -3,7 +3,7 @@
 ## Angularjs
 
 ###Angular 1.3
-  * [New Features in Angular 1.3](https://keyholesoftware.com/2014/11/17/new-features-in-angularjs-1-3/)
+  * [New Features in Angular 1.3](https://keyholesoftware.com/2014/11/17/new-features-in-angularjs-1-3/){:target="_blank"}
 
 ###Angular 1.4
   * [Medium.com - New Features in Angular 1.4](https://medium.com/angularjs-meetup-south-london/angular-new-features-in-angular-1-4-b9b47077a8b2#.j6vymxvxb)
