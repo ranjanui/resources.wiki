@@ -23,3 +23,6 @@
 ##Javascript
 ### Ecmascript 2015
   * [Ecmascript2015](http://ccoenraets.github.io/es6-tutorial/)
+
+## Other Libraries
+  * [Version JS](https://github.com/jstayton/version.js?utm_source=javascriptweekly&utm_medium=email)
