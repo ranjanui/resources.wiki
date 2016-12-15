@@ -22,7 +22,9 @@
 ### Angular Resources
   * [BindToController](http://blog.thoughtram.io/angularjs/2015/01/02/exploring-angular-1.3-bindToController.html)
 <br>
-##Javascript
+
+## Javascript
+
 ### Ecmascript 2015
   * [Ecmascript2015](http://ccoenraets.github.io/es6-tutorial/)
 
