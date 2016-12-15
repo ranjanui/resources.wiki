@@ -19,6 +19,8 @@
 ###Angular 2.1
   * [Medium.com - New Features in Angular 2.1](https://medium.com/google-developer-experts/angular-2-new-features-in-angular-2-1-94132b1888f0#.elu5mxyoc)
 
+### Angular Resources
+  * [BindToController](http://blog.thoughtram.io/angularjs/2015/01/02/exploring-angular-1.3-bindToController.html)
 <br>
 ##Javascript
 ### Ecmascript 2015
