@@ -28,6 +28,9 @@
 ### Ecmascript 2015
   * [Ecmascript2015](http://ccoenraets.github.io/es6-tutorial/)
 
+### Javascript
+ * [Javascript30](https://javascript30.com/)
+
 ## Other Libraries
   * [Version JS](https://github.com/jstayton/version.js?utm_source=javascriptweekly&utm_medium=email)
   * [Best Coding Standard - Rising Stack](https://blog.risingstack.com/javascript-clean-coding-best-practices-node-js-at-scale/)
