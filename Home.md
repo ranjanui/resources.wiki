@@ -27,6 +27,7 @@
 
 ### Ecmascript 2015
   * [Ecmascript2015](http://ccoenraets.github.io/es6-tutorial/)
+  * [Ecmascript6 Features](http://es6-features.org/)
 
 ### Javascript
  * [Javascript30](https://javascript30.com/)
