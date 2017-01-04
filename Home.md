@@ -29,6 +29,7 @@
   * [Ecmascript2015](http://ccoenraets.github.io/es6-tutorial/)
   * [Ecmascript6 Features](http://es6-features.org/)
   * [Ecmascript Setup using babel and browserify](https://www.sitepoint.com/setting-up-es6-project-using-babel-browserify/)
+  * [ES6-Learning](https://github.com/ericdouglas/ES6-Learning)
 
 ### Javascript
  * [Javascript30](https://javascript30.com/)
