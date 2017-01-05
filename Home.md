@@ -30,7 +30,6 @@
   * [Ecmascript6 Features](http://es6-features.org/)
   * [Ecmascript Setup using babel and browserify](https://www.sitepoint.com/setting-up-es6-project-using-babel-browserify/)
   * [ES6-Learning](https://github.com/ericdouglas/ES6-Learning)
-  * [Video Series](https://es6.io/)
 
 ### Javascript
  * [Javascript30](https://javascript30.com/)
