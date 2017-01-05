@@ -1,8 +1,40 @@
-# Syllabus
+# Syllabus _ref_: [Understanding ECMAScript 6](https://leanpub.com/understandinges6/read)
 
+* Introduction
+* Block Binding
 * const & let - block scoping
 * Arrow Function
 * 
+
+## Introduction
+The JavaScript core language features are defined in a standard called ECMA-262.
+
+
+## Block Binding
+Variable declarations using var are treated as if they are at the top of the function (or global scope, if declared outside of a function) regardless of where the actual declaration occurs; this is called hoisting.
+
+Block-level declarations are those that declare variables that are inaccessible outside of a given block scope. Block scopes, also called lexical scopes, are created:
+1. Inside of a function
+2. Inside of a block (indicated by the { and } characters)
+
+**let** similar to var but with block level scope
+If an identifier has already been defined in a scope, then using the identifier in a let declaration inside that scope causes an error to be thrown.
+let will not redefine an identifier that already exists in the same scope
+=====================================
+var count = 10;
+let count = 10; //error thrown
+=====================================
+var count = 30;
+// Does not throw an error
+if (condition) {
+    let count = 40;
+    // more code
+}
+====================================
+
+
+
+
 
 ### Array Function
 An arrow function expression has a shorter syntax that function expression and doesn't bind it's own this, arguments, super and new.target
