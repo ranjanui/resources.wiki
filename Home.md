@@ -34,6 +34,7 @@
 
 ### Javascript
  * [Javascript30](https://javascript30.com/)
+ * [IIFE - Immediately Invoked Function Expression](http://stackoverflow.com/questions/8228281/what-is-the-function-construct-in-javascript)
 
 ## Other Libraries
   * [Version JS](https://github.com/jstayton/version.js?utm_source=javascriptweekly&utm_medium=email)
