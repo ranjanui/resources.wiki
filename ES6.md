@@ -38,7 +38,10 @@ if (condition) {
 once declared a value using const, we can't change it ever and we have to initialized at the time of declaration.
 eg: const max_size; //throw error
     const max_size = 20; //valid
+reassigning value to const will throw an error
 
+Accessing variable defined by either let or const before declaration will cause an Reference Error.
+ 
 
 
 
