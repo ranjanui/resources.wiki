@@ -1,7 +1,7 @@
 # Syllabus _ref_: [Understanding ECMAScript 6](https://leanpub.com/understandinges6/read)
 
-* Introduction
-* Block Binding
+* Introduction 
+* [Block Binding](https://leanpub.com/understandinges6/read#leanpub-auto-block-bindings)
 * const & let - block scoping
 * Arrow Function
 * 
