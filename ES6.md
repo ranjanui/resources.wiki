@@ -24,6 +24,8 @@ let will not redefine an identifier that already exists in the same scope
 var count = 10;
 let count = 10; //error thrown
 =====================================
+
+on the other hand if we can use same identifier in different scope for let
 var count = 30;
 // Does not throw an error
 if (condition) {
@@ -31,6 +33,12 @@ if (condition) {
     // more code
 }
 ====================================
+
+**const** declaration
+once declared a value using const, we can't change it ever and we have to initialized at the time of declaration.
+eg: const max_size; //throw error
+    const max_size = 20; //valid
+
 
 
 
