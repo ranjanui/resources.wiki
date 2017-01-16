@@ -62,7 +62,46 @@ The Structure of data inside mongodb-
        "age" : 15
     }
    )**
+* you can also insert multiple document using [] array
+  **db.students.insert(
+    [{
+       "studentNo" : "1",
+       "first_name" : "Suresh",
+       "last_name" : "kumar",
+       "age" : 14
+    },
+    {
+       "studentNo" : "2",
+       "first_name" : "Ramesh",
+       "last_name" : "kumar",
+       "age" : 15
+    },
+    {
+       "studentNo" : "3",
+       "first_name" : "Mangesh",
+       "last_name" : "kumar",
+       "age" : 16
+    }
+    ]
+   )**
 
+### Query Document
+* **use school**
+* **db.students.find()**
+* **db.students.find().pretty()**
+* **db.students.findOne()** //first document returned
+* **db.students.find({"studentNo" : "2"})**
+* **db.students.find({"age": {$gt : "16"}})** //student list whose age is greater than 16
+* **db.students.find({"age": {$gte : "16"}})** //student list whose age is greater than equal to 16
+* **db.students.find({"age": {$lt : "15"}})** //student list whose age is less than 15
+* **db.students.find({"age": {$lte : "15"}})** //student list whose age is less than equal to 15
+* **db.students.find({"age": {$ne : "15"}})** //student list whose age is not equal to 15
 
+### And / Or condition
+* **db.students.find({"first_name": "Suresh", "age": "10"})** // , (comma) for and
+* **db.students.find({ $or : [{"first_name": "suresh"}, {"age": "15"}]})** // , (comma) inside $or
+* **db.students.find({ "first_name": "Suresh", $or : [{"age": "15"}, {"age": "16"}]})** // first name is suresh and age is 15 or 16
 
+### Update document
+* 
 
