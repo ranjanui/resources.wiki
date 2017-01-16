@@ -103,5 +103,21 @@ The Structure of data inside mongodb-
 * **db.students.find({ "first_name": "Suresh", $or : [{"age": "15"}, {"age": "16"}]})** // first name is suresh and age is 15 or 16
 
 ### Update document
-* 
+* **use school**
+* **db.students.find().pretty()**
+* **db.students.update({"_id": ObjectId('xyz')},{$set: {"last_name": "Some other sirname"}})** //update sir name whose id is given
+* **db.students.find()**
+* **db.students.update({"age": "16"},{$set: {"last_name": "Some other sirname"}})** //other conditions and update first document which meet condition
+* **db.students.update({"age": "16"},{$set: {"last_name": "Some other sirname"}}, {multi: true})** //update multiple document which meets the condition
 
+* db.students.save() //takes the entire json
+  **db.students.save(
+    {
+       "id": ObjectId("xyz"),
+       "studentNo": "9",
+       "first_name": "Ranjan",
+       "last_name" : "kumar",
+       "age": "18"
+    }
+  )** 
+ 
