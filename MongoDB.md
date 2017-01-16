@@ -35,5 +35,34 @@ The Structure of data inside mongodb-
 * **use mydb** //if mydb is not exist it will create new one
 * **db** //current selected db
 * **show dbs** //list out all the database
-
 * if there is no any document inside any db it will not going to list out
+
+### Delete a database
+* **use mydb** //choose which db you want to delete
+* **db.dropDatabase()** //drop current selected db
+* **show dbs**
+ 
+### Create Collection
+* **use mydb**
+* **db.createCollection("name", option)** //create collection
+   eg: db.createCollection("myCollection");
+
+* **db.mycollection.insert({"name": "Jhon"})** //if collection is there created
+
+### drop collection 
+* db.mycollection.drop() //drop the collection
+
+### Insert Documents
+* **use school**
+* **db.students.insert(
+    {
+       "studentNo" : "1",
+       "first_name" : "Suresh",
+       "last_name" : "kumar",
+       "age" : 15
+    }
+   )**
+
+
+
+
