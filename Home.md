@@ -42,6 +42,7 @@
 
 ## Git
  * [Git how to](https://githowto.com/)
+ * [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
 
 ## CSS
  * [CSS Prefixes](http://shouldiprefix.com/#appearance)
