@@ -36,9 +36,10 @@
  * [IIFE - Immediately Invoked Function Expression](http://stackoverflow.com/questions/8228281/what-is-the-function-construct-in-javascript)
  * [Clean Code Javascript](https://github.com/ryanmcdermott/clean-code-javascript#table-of-contents)
 
-## Other Libraries
+## Other
   * [Version JS](https://github.com/jstayton/version.js?utm_source=javascriptweekly&utm_medium=email)
   * [Best Coding Standard - Rising Stack](https://blog.risingstack.com/javascript-clean-coding-best-practices-node-js-at-scale/)
+  
 
 ## Git
  * [Git how to](https://githowto.com/)
