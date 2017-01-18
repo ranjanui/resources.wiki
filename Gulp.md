@@ -76,3 +76,32 @@ gulp.task('watch', function() {
   gulp.watch('source/javascript/**/*.js', ['jshint']);
 });
 ```
+
+
+### glup-webserver // gulp webserver
+* npm install --save-dev gulp-webserver
+* 
+
+### gulp-connect // gulp webserver [ref](https://code.tutsplus.com/tutorials/gulp-as-a-development-web-server--cms-20903)
+* npm install --save-dev gulp-connect
+* gulp file for running gulp connect
+```
+var gulp = require('gulp'),
+  connect = require('gulp-connect');
+ 
+gulp.task('webserver', function() {
+  connect.server();
+});
+ 
+gulp.task('default', ['webserver']);
+```
+
+* with live reload supprt
+```
+gulp.task('webserver', function() {
+  connect.server({
+    livereload: true
+  });
+});
+```
+
