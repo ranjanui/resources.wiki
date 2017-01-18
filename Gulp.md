@@ -105,3 +105,20 @@ gulp.task('webserver', function() {
 });
 ```
 
+
+### Browsersync with gulp
+Used 
+* npm install browser-sync gulp --save-dev
+* gulpfile.js
+```
+// Static Server + watching scss/html files
+gulp.task('serve', ['sass'], function() {
+
+    browserSync.init({
+        server: "./app"
+    });
+
+    gulp.watch("app/scss/*.scss", ['sass']);
+    gulp.watch("app/*.html").on('change', browserSync.reload);
+});
+```
