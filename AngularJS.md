@@ -13,32 +13,31 @@
 ### built-in template:
 * **filter** select a subset of items of array and return new array
 eg: 
-```
-<div ng-init="friends = [{name:'John', phone:'555-1276'},
-                         {name:'Mary', phone:'800-BIG-MARY'},
-                         {name:'Mike', phone:'555-4321'},
-                         {name:'Adam', phone:'555-5678'},
-                         {name:'Julie', phone:'555-8765'},
-                         {name:'Juliette', phone:'555-5678'}]"></div>
 
-<label>Search: <input ng-model="searchText"></label>
-<table id="searchTextResults">
-  <tr><th>Name</th><th>Phone</th></tr>
-  <tr ng-repeat="friend in friends | filter:searchText">
-    <td>{{friend.name}}</td>
-    <td>{{friend.phone}}</td>
-  </tr>
-</table>
-<hr>
-<label>Any: <input ng-model="search.$"></label> <br>
-<label>Name only <input ng-model="search.name"></label><br>
-<label>Phone only <input ng-model="search.phone"></label><br>
-<label>Equality <input type="checkbox" ng-model="strict"></label><br>
-<table id="searchObjResults">
-  <tr><th>Name</th><th>Phone</th></tr>
-  <tr ng-repeat="friendObj in friends | filter:search:strict">
-    <td>{{friendObj.name}}</td>
-    <td>{{friendObj.phone}}</td>
-  </tr>
-</table>
+
+
+# Directive
+* Directives are markers on a DOM element (such as an attribute, element name, comment or CSS class) that tell AngularJS's HTML compiler ($compile) to attach a specified behavior to that DOM element, or even to transform the DOM element and its children.
+* AngularJS provide huge list of built-in directives, as well as we can also create custom directives
+* list of built-in directives:
+  - ng-app, ng-bind, ng-model, ng-class, 
+  - ng-controller
+  - ng-show
+  - ng-hide
+  - ng-if etc
+
+*  As Element matches a selector in css, similarly element matches directives when it comes with directive
+* **Normalization** It normalizes an element's tag and attribute name to determine which elements match which directives.
+  - two step process:
+  a> delimit x- or data- 
+  b> dash-delimited format --> camelCase
+  eg: <div data-my-directive></div> --> myDirective
+
+* **Directive Types**: $compile can match directives based on element names, attributes, class names, as well as comments.
 ```
+<my-dir></my-dir>
+<span my-dir="exp"></span>
+<!-- directive: my-dir exp -->
+<span class="my-dir: exp;"></span>
+```
+ 
