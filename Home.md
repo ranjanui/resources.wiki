@@ -50,6 +50,7 @@
 
 ## Bootstrap
  * [Bootstrap Cheetsheet](https://hackerthemes.com/bootstrap-cheatsheet/)
-
+ * [Bootstrap class index](https://bootstrapcreative.com/resources/bootstrap-3-css-classes-index/)
+ 
 ## Terminal
  * [cmder](http://cmder.net/)
