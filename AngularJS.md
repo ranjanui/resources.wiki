@@ -52,8 +52,8 @@ eg:
     })
   ```
 * properties of return object:
-  - template: ``<div>Some text goes here</div>``
-  - templateUrl: "path-to-template/template.html"
+  - **template**: ``<div>Some text goes here</div>``
+  - **templateUrl**: "path-to-template/template.html"
     templateUrl can be a function that returns url of the template to be loaded, it takes two parameter first - the element on which directive was called, second- attr object associated with element
     eg:
     ```
@@ -77,4 +77,66 @@ eg:
       };
     });
     ```
-  - 
+  - **restrict**: 'A' //A - attribute, E - Element, C - Comment, M - Comment
+    by default when we create directive it is restrict to Element or attribute, for creating a directive using class we need to use restrict eg: restrict: 'AEC'
+  
+  - scope: {} // it will isolate the directive scope, useful for building reusable directive
+  we can also pass data to directive with isolated scope using scope attribute
+  eg: 
+  ```
+    index.html:
+    <div ng-controller="Controller">
+      <my-customer info="naomi"></my-customer>
+      <my-customer info="vojta"></my-customer>
+    </div>
+    
+    template.html:
+    Name: {{customerInfo.name}} Address: {{customerInfo.address}}
+
+    app.js
+   angular.module('docsIsolationExample', [])
+   .controller('Controller', ['$scope', function($scope) {
+     $scope.naomi = { name: 'Naomi', address: '1600 Amphitheatre' };
+     $scope.vojta = { name: 'Vojta', address: '3456 Somewhere Else' };
+   }])
+   .directive('myCustomer', function() {
+     return {
+       restrict: 'E',
+       scope: {
+         customerInfo: '=info'    //customerInfo(for directive), info(template) 
+       },
+       templateUrl: 'template.html'
+     };
+   });
+  ```  
+  = for 
+
+  - link: function(){ // some function definition } //directive that require dom manupulation use link function, used to register dom listener and to update dom, executed after template has been cloned
+    link function signature: 
+    ```
+    link: function(scope, element, attrs, controller, transcludeFn){
+       
+    }
+    scope: angular scope object
+    element: jqlite wrapped element that matches this directive
+    attrs: hash object of key-value pair of normalized attributes name with their value
+    controller: directive required controller instance or it's own controller if any
+    transcludeFn:  
+    ```
+   similar to controller we can inject dependencies to directives
+   Register an event using - element.on('eventName', function(){})
+   Clean up directive: element.on('$destroy', ...)
+   element.on('mousedown', function(){
+
+   })
+
+  - transclude: true //
+  <some-directive>
+     some value inside
+  </some-directive>
+  if we want to display the data inside this directive you have to use transclude: true
+  
+  inside directive:
+  ``template: "<div>This is some directive</div>**<div ng-transclude></div>**"``
+
+  
