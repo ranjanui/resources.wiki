@@ -40,4 +40,41 @@ eg:
 <!-- directive: my-dir exp -->
 <span class="my-dir: exp;"></span>
 ```
- 
+### Creating Directive
+* Api for registering directive: **module.directive** , similar to controller directive are registered on module
+  it takes two argument: first- directive name, second- a factory function
+  ```
+  angular.module('myModule')
+    .directive('myDirective', function(){
+       return {
+          template: 'Name: {{customer.name}}'
+       }
+    })
+  ```
+* properties of return object:
+  - template: "<div>Some text goes here</div>"
+  - templateUrl: "path-to-template/template.html"
+    templateUrl can be a function that returns url of the template to be loaded, it takes two parameter first - the element on which directive was called, second- attr object associated with element
+    eg:
+    ```
+    <div ng-controller="Controller">
+      <div my-customer type="name"></div>
+      <div my-customer type="address"></div>
+   </div>
+
+  angular.module('docsTemplateUrlDirective', [])
+    .controller('Controller', ['$scope', function($scope) {
+      $scope.customer = {
+        name: 'Naomi',
+        address: '1600 Amphitheatre'
+      };
+    }])
+    .directive('myCustomer', function() {
+      return {
+        templateUrl: function(elem, attr) {
+          return 'customer-' + attr.type + '.html';
+        }
+      };
+    });
+    ```
+  - 
