@@ -52,7 +52,7 @@ eg:
     })
   ```
 * properties of return object:
-  - template: "<div>Some text goes here</div>"
+  - template: ``<div>Some text goes here</div>``
   - templateUrl: "path-to-template/template.html"
     templateUrl can be a function that returns url of the template to be loaded, it takes two parameter first - the element on which directive was called, second- attr object associated with element
     eg:
