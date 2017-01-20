@@ -1,3 +1,4 @@
+# Nginx
 * sudo apt-get update  
 * sudo apt-get install nginx  
 * sudo vi /etc/nginx/sites-available/default
@@ -31,3 +32,9 @@ server {
 }
 ```
 * sudo nginx -s reload 
+
+
+# Apache
+sudo apt-get update
+sudo apt-get install apache2
+sudo nano /etc/apache2/sites-available/default
