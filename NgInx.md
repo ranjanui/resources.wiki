@@ -1,7 +1,8 @@
 * sudo apt-get update  
 * sudo apt-get install nginx  
 * sudo vi /etc/nginx/sites-available/default
-* ```
+* 
+```
 server {  
     listen 80;
     server_name example1.com;
