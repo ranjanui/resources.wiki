@@ -19,5 +19,9 @@
 * npm install **karma karma-jasmine jasmine-core karma-chrome-launcher** --save-dev
 * npm install angular angular-ui-router angular-mocks --save-dev
 * karma init //choose all default value
-* 
+
+
+
+### Testing Services
+
 
