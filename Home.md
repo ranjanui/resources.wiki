@@ -54,3 +54,6 @@
  
 ## Terminal
  * [cmder](http://cmder.net/)
+
+## Design
+* [Material Mobile Inspiration](https://freebiesupply.com/blog/35-fresh-app-concepts-inspired-by-material-design/)
