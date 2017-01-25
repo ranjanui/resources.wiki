@@ -2,6 +2,7 @@
 
 ## Angularjs
 * [Angular Directive Communication](http://blog.dudak.me/2014/angular-js-directive-communication-guide-part-1/)
+
 ###Angular 1.3
   * [New Features in Angular 1.3](https://keyholesoftware.com/2014/11/17/new-features-in-angularjs-1-3/)
 
