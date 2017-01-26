@@ -41,6 +41,7 @@ eg:
 <span class="my-dir: exp;"></span>
 ```
 ### Creating Directive
+* link function runs only once.
 * Api for registering directive: **module.directive** , similar to controller directive are registered on module
   it takes two argument: first- directive name, second- a factory function
   ```
