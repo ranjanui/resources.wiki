@@ -2,6 +2,8 @@
 
 ## Angularjs
 * [Angular Directive Communication](http://blog.dudak.me/2014/angular-js-directive-communication-guide-part-1/)
+* angular.element($0).scope() - access scope object in browser console - select the element in inspector -> type angular.element($0).scope() on console and enter - $0 select current element
+
 
 ###Angular 1.3
   * [New Features in Angular 1.3](https://keyholesoftware.com/2014/11/17/new-features-in-angularjs-1-3/)
