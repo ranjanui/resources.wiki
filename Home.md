@@ -40,6 +40,7 @@
 ## Other
   * [Version JS](https://github.com/jstayton/version.js?utm_source=javascriptweekly&utm_medium=email)
   * [Best Coding Standard - Rising Stack](https://blog.risingstack.com/javascript-clean-coding-best-practices-node-js-at-scale/)
+  * [Rising stars 2016](https://risingstars2016.js.org/)
   
 
 ## Git
