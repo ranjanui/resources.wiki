@@ -9,6 +9,8 @@
 
 * mkdir xyz && cd $_ //create a folder named xyz and cd in to it
 * top // info about task, memory, cpu and swap
+* netstat -tupln
+* 
 
 
 # Tools
