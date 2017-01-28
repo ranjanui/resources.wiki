@@ -12,6 +12,16 @@
 * netstat -tupln
 * 
 
+# Mac Command
+## Package Manager:
+### homebrew
+### MacPorts
+
+### running apache
+* sudo apachectl start
+* sudo apachectl stop
+* sudo apachectl restart
+
 
 # Tools
 * **htop** : interactive system-monitor process-viewer, **q** for exit
