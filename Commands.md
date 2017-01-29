@@ -27,6 +27,14 @@
 * **htop** : interactive system-monitor process-viewer, **q** for exit
   -  
 
+## Iptables
+* Command line firewall utility that uses policy chain to allow or block traffic.
+* Comes pre installed on any linux distribution.
+* To update or install it **sudo apt-get install iptables**
+* Three types of chain: input(behavior for incoming connections), output(), forward
+* 
+
+
 # vi command
 * editing read only file- :w !sudo tee %
 * find string- :/string
