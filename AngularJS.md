@@ -17,6 +17,7 @@ eg:
 
 
 # Directive
+* [Understanding Scope inside directive](http://www.infragistics.com/community/blogs/dhananjay_kumar/archive/2015/06/11/understanding-scopes-in-angularjs-custom-directives.aspx)
 * Directives are markers on a DOM element (such as an attribute, element name, comment or CSS class) that tell AngularJS's HTML compiler ($compile) to attach a specified behavior to that DOM element, or even to transform the DOM element and its children.
 * AngularJS provide huge list of built-in directives, as well as we can also create custom directives
 * list of built-in directives:
