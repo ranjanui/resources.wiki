@@ -1,4 +1,5 @@
-[testing directives](http://kadamwhite.github.io/talks/2013/angular-directive-testing/#/8)
+* [Everything about Unit Testing](http://angular-tips.com/blog/categories/unit-test/)
+* [testing directives](http://kadamwhite.github.io/talks/2013/angular-directive-testing/#/8)
 
 ## Why Test
 * Tests are the best way to prevent software defects
