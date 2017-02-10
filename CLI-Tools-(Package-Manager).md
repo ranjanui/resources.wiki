@@ -25,8 +25,29 @@
 * yarn publish //when packages is publish you can never changes the specific version.
 * yarn run
 * yarn remove
+* yarn global <add/remove/upgrades/ls/bin>
+* yarn ls //list installed packages
+* yarn bin //display the location of yarn build folder
+* yarn info
+* yarn cache
+* yarn check
+* yarn clean
+* yarn link
+* yarn login
+* yarn owner
+* yarn pack
+* yarn logout
+* yarn outdated
+* yarn self-update
+* yarn team
+* yarn tag
+* yarn test
+* yarn unlink
+* yarn why
+* yarn outdated
+* yarn licences
 * 
-
+ 
 # NPM
 
 # Bower
