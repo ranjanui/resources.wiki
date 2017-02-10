@@ -10,16 +10,28 @@
 ### Why Yarn
 
 ### Installing
-* npm install yarn -g
+* npm install yarn -g or npm install yarn --global
 
 ### Commands
+* yarn or yarn install //installing all packages
+* yarn update //update yarn
+* yarn --version or yarn -v
 * yarn init  //create package.json
-* yarn add <package> //
-* yarn install
-* yarn publish
+* yarn add <package_name> //install packages
+* yarn add <package_name>@<version>
+* yarn upgrade <package_name> //upgrading a dependency
+* yarn remove <package> //removing dependency
+* yarn install //
+* yarn publish //when packages is publish you can never changes the specific version.
+* yarn run
 * yarn remove
 * 
 
 # NPM
 
 # Bower
+
+#Chocolatey - package manager for window
+
+
+
