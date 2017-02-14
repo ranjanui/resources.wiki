@@ -1,3 +1,12 @@
+## undefined and null
+
+
+## Hoisting in javascript
+* Any var declaration moved to the very top of the function.
+* var has functional scope 
+* es6 introduces const and let keyword which has block scope.
+
+
 ## 'use strict'
 * Javascript code should be executed in strict mode
 * New in javascript1.8.5 (ES5)
