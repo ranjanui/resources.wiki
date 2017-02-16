@@ -1,5 +1,7 @@
 # My Awesome Resource List
 
+* [HTML Element Reference](http://htmlreference.io/)
+
 ## Angularjs
 * [Angular Directive Communication](http://blog.dudak.me/2014/angular-js-directive-communication-guide-part-1/)
 * angular.element($0).scope() - access scope object in browser console - select the element in inspector -> type angular.element($0).scope() on console and enter - $0 select current element
