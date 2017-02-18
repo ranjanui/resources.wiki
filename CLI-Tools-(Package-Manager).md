@@ -50,6 +50,13 @@
  
 # NPM
 
+### adding / removing proxy
+* npm --proxy http://abc.def.com:3128
+* npm --https-proxy http://abc.def.com:3128
+
+* npm config rm proxy
+* npm config rm https-proxy
+
 # Bower
 
 #Chocolatey - package manager for window
