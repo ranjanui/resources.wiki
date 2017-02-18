@@ -1,3 +1,27 @@
+# ES6
+
+## Intro
+* Superset of ES5 / JAVASCRIPT
+* Transpiler - Traceur, Babel
+* Setup Traceur
+- npm install traceur -g
+- traceur file1.js //output of file1.js
+- traceur --out output.js a.js b.js //compile a.js, b.js to outpul.js 
+- traceur --dir inputDir outputDir 
+- include output.js to html directly not works
+-- for this we need to add traceur.js file which is actually compiler and bootstrap.js
+
+- set harmony flag for chrome: chrome://flags - enable harmony flag
+
+
+
+## Block level scope
+* 
+
+
+
+
+
 # Syllabus _ref_: [Understanding ECMAScript 6](https://leanpub.com/understandinges6/read)
 
 * Introduction 
