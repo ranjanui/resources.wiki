@@ -1,8 +1,10 @@
 # ES6
+* Standard for scripting language
+* Not all features supported by all browser
 
 ## Intro
 * Superset of ES5 / JAVASCRIPT
-* Transpiler - Traceur, Babel
+* Transpiler - Traceur, **Babel**, (Google Chrome Canary)
 * Setup Traceur
 - npm install traceur -g
 - traceur file1.js //output of file1.js
@@ -15,10 +17,27 @@
 
 
 
-## Block level scope
-* 
+## const
+```
+ const pi = 3.14;
+ pi = 3; //error
+```
+```
+ const x = 19;
+ const x = 17; //error
+```
+```
+ const obj = {name: "ranjan", age: 27}
+ obj.name = "gautam";
+```
 
+## let
+* lexical scope (local scope)
+```
+let x = 10;
+```
 
+##
 
 
 
