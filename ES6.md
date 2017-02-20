@@ -37,7 +37,93 @@
 let x = 10;
 ```
 
-##
+```
+
+```
+
+## Arrow Function
+* Short and concise syntax for writing function
+```
+var getRegValue = function() {
+  return 10;
+}
+console.log(getRegValue());
+
+
+const getArrowValue = () => {
+  return 10;
+}
+console.log(getArrowValue());
+```
+
+* if function has only one statement, and one param
+
+```
+  const getArrowValue = m => 10*m
+```
+
+* you have multiple param you parenthesis
+```
+  const getArrowVal = (m, bonus) => 10*m+bonus;
+```
+
+* if you have multiple statement in function
+```
+  const getArrowVal = (m, bonus) => {
+     let x = 10*m + bonus;
+     return x;
+  }
+```
+## Lexical this
+* Local this to the function
+```
+var employee = {
+  id: 1,
+  greet: function() {
+    console.log(this.id);
+  }
+}
+employee.greet() //working fine
+```
+
+```
+var employee = {
+  id: 1,
+  greet: function() {
+    setTimeout(function() {
+      console.log(this.id)
+    }, 1000)
+  }
+}
+employee.greet() //not working 
+```
+
+```
+var employee = {
+  id: 1,
+  greet: function() {
+    var that = this;
+    setTimeout(function() {
+      console.log(that.id)
+    }, 1000)
+  }
+}
+employee.greet() //working fine
+```
+
+```
+var employee = {
+  id: 1,
+  greet: function() {
+    setTimeout(() => {
+      console.log(this.id)
+    }, 1000)
+  }
+}
+employee.greet() //working fine
+```
+
+
 
 
 
