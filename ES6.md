@@ -74,6 +74,8 @@ console.log(getArrowValue());
      return x;
   }
 ```
+
+
 ## Lexical this
 * Local this to the function
 ```
@@ -122,6 +124,218 @@ var employee = {
 }
 employee.greet() //working fine
 ```
+
+## Default Function Parameter
+
+* if the parameter is not specified during function call, then its value would be undefined
+```
+let getValue = function(val) {
+  console.log(val);
+}
+getValue(); //no value passsed as param
+```
+
+```
+let getValue = function(val = 10, bonus=5) { //default value
+  console.log(val+bonus);
+}
+getValue(); //15
+getValue(20); //25
+getValue(20, 30); //50
+getValue(undefined, 30); //40 ignored first parameter
+```
+
+```
+let getValue = function(val = 10, bonus=val*0.1) { //default value
+  console.log(val+bonus);
+}
+getValue(); // 11 //arguments.length = 0
+getValue(20); //22 //arguments.length = 1
+getValue(20, 30); //50 //arguments.length = 2
+```
+
+## Rest Operator
+
+```
+let displayColors = function() {
+  for(let i in arguments) {
+    console.log(arguments[i]);
+  }
+}
+displayColors('Red');
+displayColors('Red', 'Blue');
+displayColors('Red', 'Blue', 'Green');
+```
+
+
+* Suppose we want to display some message before printing the colors
+```
+let displayColors = function(message) {
+  console.log(message);
+  for(let i in arguments) {
+    console.log(arguments[i]);
+  }
+}
+
+let message = "List of colors";
+displayColors(message, 'Red'); //working ridiculously
+displayColors(message, 'Red', 'Blue');
+displayColors(message, 'Red', 'Blue', 'Green'); 
+```
+
+```
+let displayColors = function(message, ...colors) {
+  console.log(message);
+  for(let i in colors) {
+    console.log(colors[i]);
+  }
+}
+
+let message = "List of colors";
+displayColors(message, 'Red'); //working correctly
+displayColors(message, 'Red', 'Blue');
+displayColors(message, 'Red', 'Blue', 'Green'); 
+```
+
+## Spread Operator (opposite to Rest Operator)
+*  used during function call, while rest operator used during function definition.
+```
+let displayColors = function(message, ...colors) {
+  console.log(message);
+  for(let i in colors) {
+    console.log(colors[i]);
+  }
+}
+
+let message = "List of colors";
+let colorArr = ['Orange', 'Yellow', 'Indigo'];
+
+displayColors(message, ...colorArray);
+```
+
+
+## Object Literal (Shorhand notation)
+
+* if keys for an object is same as value, we omit variable that is used for value of an object
+```
+let firstName = 'Chandler';
+let lastName = 'Bing';
+
+let person = {
+  firstName: firstName,
+  lastName: lastName
+}
+console.log(person);
+```
+
+```
+let firstName = 'Chandler';
+let lastName = 'Bing';
+
+let person = {
+  firstName,
+  lastName
+}
+console.log(person);
+```
+
+```
+let firstName = 'Chandler';
+let lastName = 'Bing';
+
+let person = {
+  firstName,
+  lastName
+}
+
+function createPerson(firstName, lastName, age) {
+  let fullName = firstName + " " + lastName;
+
+  return {
+    firstName,
+    lastName,
+    fullName,
+    isSenior() {  //shorhand notation for function
+      return age > 60;
+    }
+  }
+}
+
+let p = createPerson("Ross", "Geller", 32);
+
+console.log(p.firstName);
+console.log(p.lastName);
+console.log(p.fullName);
+console.log(p.isSenior());
+```
+
+* we can use variable as property name
+```
+let ln = "last name";
+var person = {
+  "first name": "Chandler",
+  [ln] : "Kumar"  //need to use square bracket
+}  
+
+console.log(person);
+```
+
+## Destructuing Array
+
+```
+let employee = ["raj", "shyam", "male"];
+let [fname, lname, gender] = employee;
+
+console.log(fname);
+console.log(lname);
+console.log(gender);
+``` 
+
+```
+let employee = ["raj", "shyam"];
+let [fname, lname, gender] = employee;
+
+console.log(fname);
+console.log(lname);
+console.log(gender); //undefined
+```
+
+```
+let employee = ["raj", "shyam", male];
+let [, , gender] = employee;
+
+console.log(gender); //male
+```
+
+* using rest operator
+```
+let employee = ["raj", "shyam"];
+let [fname, ...element] = employee;
+
+console.log(fname);
+console.log(element); 
+```
+
+* can also assign default value
+```
+let employee = ["raj", "shyam"];
+let [fname, lname, gender="female"] = employee;
+
+console.log(gender); //female
+```
+
+
+## Destructruing Object
+*
+
+
+
+
+
+
+
+
+
 
 
 
