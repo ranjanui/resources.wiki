@@ -326,10 +326,36 @@ console.log(gender); //female
 
 
 ## Destructruing Object
+```
+let employee = {
+  fname: "raj", 
+  lname: "shyam"
+  gender: "Male"
+};
+let {fname, lname, gender} = employee;
+
+console.log(fname);
+console.log(lname);
+console.log(gender); 
+```
+
+* we can use alias
+```
+let employee = {
+  fname: "raj", 
+  lname: "shyam"
+  gender: "Male"
+};
+let {fname: f, lname: l, gender: g} = employee;
+
+console.log(f);
+console.log(l);
+console.log(g); 
+```
+
+
+## String Template
 *
-
-
-
 
 
 
