@@ -17,7 +17,7 @@
 * yarn update //update yarn
 * yarn --version or yarn -v
 * yarn init  //create package.json
-* yarn add <package_name> //install packages
+* yarn add <package_name> //install packages [--dev] - devDependency
 * yarn add <package_name>@<version>
 * yarn upgrade <package_name> //upgrading a dependency
 * yarn remove <package> //removing dependency
