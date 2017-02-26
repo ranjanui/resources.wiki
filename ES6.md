@@ -571,6 +571,52 @@ import {fname as f, lname as l} from './ModuleB.js'
 console.log(`${f} ${l}`);
 ```
 
+* **default** export: if we have one variable or function to be exported, use export default
+* don't need to use curly braces in import statement, also don't necessary to be match the exported variable
+```
+ModuleA
+let name = `Ranjan`;
+export default name
+
+ModuleB
+import **firstName** from './ModuleA.js';
+console.log(firstName)
+```
+* for alias with default we need to use curly braces
+```
+ModuleB
+import {firstName as **n**} from './ModuleA.js';
+console.log(n)
+```
+* it also exporting class and function
+```
+ModuleA
+export function greet(msg) {
+   console.log(msg);
+}
+export class GreetMessage {
+   constructor() {
+      console.log('running constructor');
+   }
+   greet() {
+      console.log('Hello world')
+   }
+}
+
+ModuleB
+import {greet, GreetMessage} from './ModuleA.js';
+greet();
+let gm = new GreetMessage();
+gm.greet();
+```
+
+```
+ModuleA
+export class 
+```
+
+
+
 * Whenever a module is loaded it is hoisted at th top
 * imports are read only, you can not change value
 
