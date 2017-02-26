@@ -617,8 +617,83 @@ gm.greet();
 # Sets & Maps
 * In ES5 there one type of collection - Array
 * Set - a list of value, but can not contains duplicate value
-* Set is used for check weather value exist or not
-* Map is used for retrieve the value
+* **Set** is used for check weather value exist or not
+* **Map** is used for retrieve the value
+
+* Implementation using es5
+```
+//set
+let mySet = Object.create(null);
+mySet.id = true; //true / 1 / 0
+if(mySet.id) { //check value
+   console.log("Value Exist"); //true -> true, 1 -> true, 0-> false
+}
+//not sure weather it checks for non zero value or value exists
+
+
+//map //collection of key value pair
+let myMap = Object.create(null);
+myMap.name = "Ranjan";
+let val = myMap.name;
+console.log(val); //print Ranjan
+
+
+myMap[100] = "Hello"; //using key as number
+console.log(myMap["100"]); //but object property can only be string, this can be huge problem
+
+let ob1 = {};
+let ob2 = {};
+
+myMap[ob1] = "World";
+console.log(myMap[ob1]); //print world
+console.log(myMap[ob2]); //print world
+//because key only be string and string representation of these object are same [object object] 
+//ob1.toString() is equal to ob2.toString() 
+```
+* With the help of above example we just missing some data structre that works well for mapping value, that is why sets and maps are useful
+
+* Sets - data structure that keeps unique value 
+```
+let mySet = new Set();
+mySet.add('Hello'); // adding element
+console.log(mySet.size); //getting size
+
+mySet.add(1); //mySet.size - 2
+mySet.add(1); //mySet.size - 2 //duplicate value
+
+let ob1 = {};
+let ob2 = {};
+
+mySet.add(ob1);
+mySet.add(ob2);
+
+mySet.size; //it is 4, object not converted to string type
+```
+
+```
+let mySet = new Set([1,2,3,4,4,4]);
+mySet.size; //4, cause it ignore the repeated value
+```
+
+* we can also chained the set methods
+```
+let mySet = new Set().add('Hello').add('world');
+mySet.size; //2
+```
+* we can check for value is there or not in set, and also we can delete items
+```
+mySet.has('world'); //returns true/false
+mySet.delete('world'); //if it there in set true else false
+```
+
+# weakset
+* earlier was also called string set.
+
+
+
+
+
+
 
 
 
