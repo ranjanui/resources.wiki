@@ -355,17 +355,224 @@ console.log(g);
 
 
 ## String Template
-*
+* Earlier in javascript
+```
+var name = "Jhon";
+var str = "Hello " + name + ", Welcome to the JS world";
+```
+
+* In ES6 - we use backtick 
+```
+var name = "Jhon";
+var str = `Hello ${name}, Welcome to the JS world`;
+```
+
+* you can also include single as well as double quotes
+```
+let str = `Hello "Ranjan", welcome to 'world' of wonder`
+``` 
+
+* It support multiline string, using backtick white spaces are significant
+```
+let str = `Hey there,
+welcome to the world of wonder
+`
+```
+
+## for of loop -used with Iterable and array
+* Using for in loop
+```
+let colors = ['red', 'green', 'blue'];
+for (let index in colors) {
+   console.log(colors[index]); //red green blue
+}
+```
+
+* Using for of loop
+```
+let colors = ['red', 'green', 'blue'];
+for (let color of colors) {
+   console.log(color); // red green blue
+}
+```
+
+* Using for in loop with string
+```
+let str = "ABC";
+for (let index in str) {
+   console.log(str[index]); //A B C
+}
+```
+
+* Using for of loop with string
+```
+let str = "ABC";
+for (let s of str) {
+   console.log(s); //A B C
+}
+```
 
 
+# Class
 
+* special function with a keyword class, instantiated with new keyword
+* typeof is function
+```
+class Employee {
 
+}
+let emp = new Employee();
+console.log(typeof emp); //function
+```
 
+* Classes is not hoisted as functions are.
+```
+employee(); //due to hoisting it wont show error
+function employee() {}
+employee();
+```
 
+```
+let emp = new Employee(); //working fine 
+class Employee {}
+let emp = new Employee(); //working fine
+```
 
+* Adding method to the class is same adding method to the prototype object.
+```
+class Employee {
+   greet() {}
+}
+let p = new Employee();
+console.log(p.greet === Employee.prototype.greet); //true
+```
 
+* class body can contains only methods not properties (3 types of methods)
+1. Constructor Methods: one per class, initialising object
+2. Static Method: That can run without referring to instance of class, directly with the name of class
+3. Prototype Method: Normal method for class
 
+```
+class Person {
+   constructor(name) {
+      this.name = name;
+      console.log(this.name+ " constructor");
 
+   }
+   static staticMethod() {
+      console.log("static method");
+   }
+   greet() {
+      console.log("Hello "+ this.name );
+   }
+}
+let p = new Person("Ranjan"); //constructor
+Person.staticMethod(); //static function call
+p.greet(); //prototype method call
+```
+
+* **Inheritance** extends keyword, if there is no constructor available for instance of class, it will call of constructor of parent class 
+```
+class Person{
+   constructor(name) {
+      this.name = name;
+      console.log(this.name)
+   }
+}
+class Employee extends Person{}
+
+let emp = Employee('Ranjan'); //Ranjan calls constructor of parent class
+```
+
+```
+class Person{
+   constructor(name) {
+      this.name = name;
+      console.log(this.name + " Parent constructor");
+   }
+   getID() {
+      return 10;
+   }
+}
+class Employee extends Person{
+   constructor(name) {
+      super(name); //parent class constructor call first
+      this.name = name;
+      console.log(this.name + " Child constructor");
+   }
+   getID() {
+      return 50;
+   }
+}
+
+let emp = Employee('Ranjan'); //Ranjan Parent constructor Ranjan Child constructor
+console.log(emp.getID())
+```
+
+* if derived class has the method available the it calls, other wise looks for parent
+* if you want to call parent class method call super.getID()
+
+# Modules
+* Keeping related code together
+* export / import - variable and function
+* module loader - traceur/ babel/ 
+* npm install es6-module-loader traceur systemjs
+* Create a HTML file
+```
+<html>
+  <head>
+    <script src="../traceur.js"></script>
+    <script src="../system.src.js"></script>
+    <script src="../es6-module-loader-dev.js"></script>
+  </head>
+  <body>
+    <script>
+       System.import('src/moduleA.js');
+    </script>
+  </body>
+</html>
+
+ModuleA.js
+
+ModuleB.js
+
+```
+
+* two type of exports - named and default
+```
+ModuleA
+export let fname = "Ranjan";
+export let lname = "kumar";
+
+ModuleB
+import {fname, lname} from './ModuleB.js'
+console.log(`${fname} ${lname}`);
+```
+
+```
+ModuleA
+let fname = "Ranjan";
+let lname = "kumar";
+export {fname, lname};
+
+ModuleB
+import {fname, lname} from './ModuleB.js'
+console.log(`${fname} ${lname}`);
+```
+
+```
+ModuleA
+let fname = "Ranjan";
+let lname = "kumar";
+export {fname, lname};
+
+ModuleB
+import {fname as f, lname as l} from './ModuleB.js'
+console.log(`${f} ${l}`);
+```
+
+* Whenever a module is loaded it is hoisted at th top
+* imports are read only, you can not change value
 
 # Syllabus _ref_: [Understanding ECMAScript 6](https://leanpub.com/understandinges6/read)
 
