@@ -610,15 +610,17 @@ let gm = new GreetMessage();
 gm.greet();
 ```
 
-```
-ModuleA
-export class 
-```
-
-
-
 * Whenever a module is loaded it is hoisted at th top
 * imports are read only, you can not change value
+
+
+# Sets & Maps
+* In ES5 there one type of collection - Array
+* Set - a list of value, but can not contains duplicate value
+* Set is used for check weather value exist or not
+* Map is used for retrieve the value
+
+
 
 # Syllabus _ref_: [Understanding ECMAScript 6](https://leanpub.com/understandinges6/read)
 
