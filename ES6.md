@@ -687,7 +687,38 @@ mySet.delete('world'); //if it there in set true else false
 ```
 
 # weakset
-* earlier was also called string set.
+* earlier was also called strong set.
+* let's see an example: 
+```
+let mySet = new Set();
+let key = {};
+mySet.add(key);
+console.log(mySet.size); //1
+
+key = null; //now it is not an object
+console.log(mySet.size); //1
+
+//for retrieving
+key = [...mySet][0]; //key object loose the ref, but in set it is still alive
+```
+* to overcome this situation, that when reference of object disappear, ref of that object in set also going to be disappear, we use weakset
+* weakset similar to set - it has add, delete, size everything what set is having
+* but it is only used with object not with primitives
+
+```
+let mySet = new WeakSet();
+let key = {};
+mySet.add(key);
+console.log(mySet.has(key)); true
+key = null;
+
+//now we can not use mySet.has(key); because we need at least one ref to run this
+```
+
+* Memory is handled properly
+
+# Map
+
 
 
 
