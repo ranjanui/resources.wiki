@@ -61,5 +61,8 @@
 ## Terminal
  * [cmder](http://cmder.net/)
 
+## Google search
+* [10 Ways to Search Google for Information That 96% of People Don’t Know About](https://brightside.me/wonder-curiosities/10-ways-to-search-google-for-information-that-96-of-people-dont-know-about-256760/)
+
 ## Design
 * [Material Mobile Inspiration](https://freebiesupply.com/blog/35-fresh-app-concepts-inspired-by-material-design/)
