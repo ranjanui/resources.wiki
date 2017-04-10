@@ -2,6 +2,7 @@
 
 ## undefined and null
 
+## <meta http-equivalent=""
 
 ## Hoisting in javascript
 * Any var declaration moved to the very top of the function.
