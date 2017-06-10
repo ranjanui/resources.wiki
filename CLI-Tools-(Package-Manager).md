@@ -80,6 +80,7 @@
 
 * npm config rm proxy
 * npm config rm https-proxy
+* npm i -D webpack
 
 # Bower
 
