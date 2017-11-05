@@ -1,4 +1,5 @@
 # Linux Command
+* sudo !!
 * ls //list directory **ls [option] [file]**
   - options
     -l(long listing)
